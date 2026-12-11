@@ -580,6 +580,8 @@ public class MessageService {
                             content
                     ));
 
+                    EmbedFormatter.appendEmbeds(sb, m.getEmbeds());
+
                     List<Message.Attachment> attachments = m.getAttachments();
                     if (!attachments.isEmpty()) {
                         sb.append("\n  Attachments:");
